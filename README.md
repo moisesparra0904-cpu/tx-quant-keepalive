@@ -1,2 +1,3 @@
 # tx-quant-keepalive
-Public 24/7 cron health monitor (zero code, zero secrets)
+
+Automated 24/7 health-check scheduler (`/health`). Contains zero source code and zero secrets.
